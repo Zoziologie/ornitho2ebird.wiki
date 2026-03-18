@@ -1,4 +1,4 @@
-# biolovision2eBird FAQ
+# ornitho2eBird FAQ
 
 ## Issues with taxonomic matching
 
@@ -22,7 +22,7 @@ eBird may take several days, sometimes up to a week, to process your data. This 
 
 ## Location not linked to a hotspot
 
-Even when you correctly select a hotspot in the biolovision2eBird interface, the imported checklist may not be linked to that hotspot. The name and GPS coordinates may match, but the checklist remains unlinked.
+Even when you correctly select a hotspot in the ornitho2eBird interface, the imported checklist may not be linked to that hotspot. The name and GPS coordinates may match, but the checklist remains unlinked.
 
 This is a known issue with no clear solution. The matching process during import is a black box, and attempts such as rounding coordinates or modifying names do not consistently resolve the problem.
 
@@ -30,6 +30,12 @@ This is a known issue with no clear solution. The matching process during import
 [Edit the checklist location and merge it with the hotspot](https://support.ebird.org/en/support/solutions/articles/48000850891-choosing-and-managing-locations-in-ebird#anchorMergeLocation).
 
 The [Zoziologie Chrome extension](https://github.com/Zoziologie/Zoziologie-Chrome-Extension) adds a direct link to the “My Locations” page from each checklist, which can help when editing multiple checklists.
+
+---
+
+## Distance unit
+
+In the ornitho2ebird interface, we display unit in meters, but ebird requires distance in miles. Therefore the export csv should contains distance in miles. 
 
 ---
 
