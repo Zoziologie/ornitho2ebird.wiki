@@ -8,7 +8,6 @@ We automatically match the taxon ID from ornitho to the corresponding eBird comm
 
 During your first imports, you may still need to [manually match species names](https://support.ebird.org/en/support/solutions/articles/48000907878-upload-spreadsheet-data-to-ebird#anchorCleanData), even when they appear identical. The eBird import tool remembers your corrections, so the number of required fixes will decrease over time, although some recurring mismatches may persist for unclear reasons.
 
----
 
 ## Long processing time
 
@@ -18,7 +17,6 @@ Get familiar with this page, you will see it often.
 
 eBird may take several days, sometimes up to a week, to process your data. This is normal and cannot be sped up. You can check the status of your uploads on the [My Imports page](https://ebird.org/import/status/all.htm).
 
----
 
 ## Location not linked to a hotspot
 
