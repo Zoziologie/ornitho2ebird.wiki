@@ -17,7 +17,6 @@ Get familiar with this page, you will see it often.
 
 eBird may take several days, sometimes up to a week, to process your data. This is normal and cannot be sped up. You can check the status of your uploads on the [My Imports page](https://ebird.org/import/status/all.htm).
 
-
 ## Location not linked to a hotspot
 
 Even when you correctly select a hotspot in the ornitho2eBird interface, the imported checklist may not be linked to that hotspot. The name and GPS coordinates may match, but the checklist remains unlinked.
@@ -29,13 +28,11 @@ This is a known issue with no clear solution. The matching process during import
 
 The [Zoziologie Chrome extension](https://github.com/Zoziologie/Zoziologie-Chrome-Extension) adds a direct link to the “My Locations” page from each checklist, which can help when editing multiple checklists.
 
----
 
 ## Distance unit
 
 In the ornitho2ebird interface, we display unit in meters, but ebird requires distance in miles. Therefore the export csv should contains distance in miles. 
 
----
 
 ## German tutorial
 
