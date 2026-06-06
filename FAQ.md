@@ -19,7 +19,7 @@ eBird may take several days, sometimes up to a week, to process your data. This 
 
 ## Location not linked to a hotspot
 
-Even when you correctly select a hotspot in the ornitho2eBird interface, the imported checklist may not be linked to that hotspot. The name and GPS coordinates may match, but the checklist remains unlinked.
+Even when you correctly select a hotspot in the ornitho2eBird interface (in the map of Checklist details), the imported checklist may not be linked to that hotspot. The name and GPS coordinates may match, but the checklist remains unlinked.
 
 This is a known issue with no clear solution. The matching process during import is a black box, and attempts such as rounding coordinates or modifying names do not consistently resolve the problem.
 
