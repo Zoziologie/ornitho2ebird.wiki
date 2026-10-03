@@ -2,12 +2,17 @@
 
 ## Issues with taxonomic matching
 
-We automatically match the taxon ID from ornitho to the corresponding eBird common name to facilitate taxonomy alignment. If you encounter any issues, please report them via a [GitHub issue](https://github.com/Zoziologie/ornitho2ebird/issues/15). Following recent taxonomy updates, some mismatches may still occur.
+ornitho2eBird writes eBird's **scientific name** for every species (columns Genus and Species) and leaves the common name empty. eBird recognises scientific names whatever the language of your eBird account, so there is normally nothing to match after import.
 
-**Important:** make sure that the taxonomy language selected in ornitho2eBird matches the one used in your eBird settings.
+A few exceptions:
 
-During your first imports, you may still need to [manually match species names](https://support.ebird.org/en/support/solutions/articles/48000907878-upload-spreadsheet-data-to-ebird#anchorCleanData), even when they appear identical. The eBird import tool remembers your corrections, so the number of required fixes will decrease over time, although some recurring mismatches may persist for unclear reasons.
+- **Rock Pigeon (*Columba livia*) and Common Snipe (*Gallinago gallinago*)**: eBird's importer does not recognise these two names on its own. The first time, choose the species on eBird's [Fix species](https://support.ebird.org/en/support/solutions/articles/48000907878-upload-spreadsheet-data-to-ebird#anchorCleanData) page. eBird remembers your choice for all later imports.
+- **Species the app could not link to eBird** keep the name from your source website. The export page lists them. Match them once on the Fix species page as well.
+- **After eBird's yearly taxonomy update** (usually October), a few species may need matching for a short while, until ornitho2eBird is updated.
 
+If eBird asks you to match another species, or a species ends up as the wrong taxon, please [open an issue](https://github.com/Zoziologie/ornitho2ebird/issues) with the species name and your source website.
+
+The tests behind this are documented in [#38](https://github.com/Zoziologie/ornitho2ebird/issues/38).
 
 ## Long processing time
 
