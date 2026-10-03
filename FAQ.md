@@ -36,11 +36,11 @@ The [Zoziologie Chrome extension](https://github.com/Zoziologie/Zoziologie-Chrom
 
 ## Distance unit
 
-In the ornitho2ebird interface, we display unit in meters, but ebird requires distance in miles. Therefore the export csv should contains distance in miles. 
+The app shows distances in kilometres. The exported CSV contains miles, because eBird's import format requires them; eBird then displays the distance in the units of your account.
 
 
 ## German tutorial
 
-A helpful video tutorial by [@lukassobotta6257](https://www.youtube.com/@lukassobotta6257)
+A helpful video tutorial by [@lukassobotta6257](https://www.youtube.com/@lukassobotta6257). It was recorded with an earlier version: the "eBird taxonomy language" setting it shows no longer exists, and species no longer need to be matched by hand.
 
 [![image](https://github.com/user-attachments/assets/7e30e56e-4ea2-40f1-9f07-f901e9f48ef5)](https://www.youtube.com/watch?v=d9JmbH7uVBE)
